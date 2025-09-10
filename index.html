@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London Casino Elite - Premier Casino Hotels & Luxury Gaming</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>London Casino Elite</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#hotels">Hotels</a></li>
+                <li><a href="#gaming">Gaming</a></li>
+                <li><a href="#dining">Dining</a></li>
+                <li><a href="#deals">Deals</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>London's Premier Casino Hotels</h1>
+            <p>Experience the ultimate luxury at London's most exclusive casino hotels and gaming destinations</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Book a Casino Hotel Now</button>
+                <button class="btn btn-secondary">Explore Amenities</button>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <h3>10+</h3>
+                <p>Premium Hotels</p>
+            </div>
+            <div class="stat">
+                <h3>5★</h3>
+                <p>Luxury Rating</p>
+            </div>
+            <div class="stat">
+                <h3>24/7</h3>
+                <p>Gaming & Service</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Hotels Section -->
+    <section id="hotels" class="featured-hotels">
+        <div class="container">
+            <div class="section-header">
+                <h2>Top Casino Hotels in London</h2>
+                <p>Experience the perfect blend of luxury accommodation and world-class gaming</p>
+            </div>
+            
+            <div class="hotels-grid" id="hotelsGrid">
+                <!-- Hotels will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Picks Section -->
+    <section class="premium-picks">
+        <div class="container">
+            <div class="section-header">
+                <h2>5-Star Premium Picks</h2>
+                <p>Our most exclusive casino hotel experiences</p>
+            </div>
+            
+            <div class="premium-grid" id="premiumGrid">
+                <!-- Premium hotels will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Deals Section -->
+    <section id="deals" class="deals-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Exclusive Casino Resort Deals</h2>
+                <p>Limited-time offers and VIP gaming experiences</p>
+            </div>
+            
+            <div class="deals-grid">
+                <div class="deal-card">
+                    <div class="deal-badge">Up to 40% Off</div>
+                    <h3>Weekend Gaming Package</h3>
+                    <p>2 nights luxury accommodation + £200 gaming credits + breakfast</p>
+                    <div class="deal-price">From £299/night</div>
+                    <button class="btn btn-primary">Claim Deal Now</button>
+                </div>
+                
+                <div class="deal-card">
+                    <div class="deal-badge">VIP Experience</div>
+                    <h3>Private Gaming Suite</h3>
+                    <p>Exclusive high-roller experience with personal concierge service</p>
+                    <div class="deal-price">From £899/night</div>
+                    <button class="btn btn-primary">Book VIP Experience</button>
+                </div>
+                
+                <div class="deal-card">
+                    <div class="deal-badge">Premium Package</div>
+                    <h3>Luxury Casino Escape</h3>
+                    <p>3 nights + spa treatments + fine dining + gaming credits</p>
+                    <div class="deal-price">From £599/night</div>
+                    <button class="btn btn-primary">View Package</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- London Areas Section -->
+    <section class="london-areas">
+        <div class="container">
+            <div class="section-header">
+                <h2>Best Casino Hotels by London Area</h2>
+                <p>Discover premier gaming destinations across London's finest districts</p>
+            </div>
+            
+            <div class="areas-grid">
+                <div class="area-card" data-area="mayfair">
+                    <div class="area-icon">🏛️</div>
+                    <h3>Mayfair</h3>
+                    <p>Luxury hotels near exclusive private gaming clubs</p>
+                    <button class="btn btn-outline">Explore Mayfair</button>
+                </div>
+                
+                <div class="area-card" data-area="covent-garden">
+                    <div class="area-icon">🎭</div>
+                    <h3>Covent Garden</h3>
+                    <p>Hotels near the famous Hippodrome Casino</p>
+                    <button class="btn btn-outline">Explore Covent Garden</button>
+                </div>
+                
+                <div class="area-card" data-area="leicester-square">
+                    <div class="area-icon">🎰</div>
+                    <h3>Leicester Square</h3>
+                    <p>Heart of London's casino entertainment district</p>
+                    <button class="btn btn-outline">Explore Leicester Square</button>
+                </div>
+                
+                <div class="area-card" data-area="park-lane">
+                    <div class="area-icon">🌟</div>
+                    <h3>Park Lane</h3>
+                    <p>Prestigious hotels with gaming facilities</p>
+                    <button class="btn btn-outline">Explore Park Lane</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Responsible Gambling Notice -->
+            <div class="responsible-gambling">
+                <div class="gambling-notice">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>Gamble Responsibly</span>
+                    <a href="https://www.begambleaware.org" target="_blank" rel="noopener">BeGambleAware.org</a>
+                    <span>|</span>
+                    <a href="https://www.gamcare.org.uk" target="_blank" rel="noopener">GamCare.org.uk</a>
+                </div>
+            </div>
+            
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>London Casino Elite</h3>
+                    <p>Your premier destination for luxury casino hotel experiences in London.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hotels">Hotels</a></li>
+                        <li><a href="#gaming">Gaming</a></li>
+                        <li><a href="#dining">Restaurants</a></li>
+                        <li><a href="#deals">Special Deals</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Spa & Wellness</a></li>
+                        <li><a href="#">Shopping</a></li>
+                        <li><a href="#">Attractions</a></li>
+                        <li><a href="#">Concierge</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 1 Mayfair, London W1J 8BE</p>
+                        <p><i class="fas fa-phone"></i> +44 20 7123 4567</p>
+                        <p><i class="fas fa-envelope"></i> info@londoncasinoelite.com</p>
+                        <p><i class="fas fa-clock"></i> 24/7 Support</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 London Casino Elite. All rights reserved.</p>
+                <p class="age-restriction">This content is not intended for audiences under 18 years of age.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">About Us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Age Verification Modal -->
+    <div id="ageModal" class="age-modal">
+        <div class="age-modal-content">
+            <div class="age-modal-header">
+                <i class="fas fa-shield-alt"></i>
+                <h2>Age Verification Required</h2>
+            </div>
+            <div class="age-modal-body">
+                <p>This website contains content related to gambling and casino services.</p>
+                <p><strong>You must be 18 years or older to continue.</strong></p>
+                <p>By clicking "I am 18 or older", you confirm that you meet the age requirement and agree to our terms of service.</p>
+                <div class="responsible-gambling-links">
+                    <p>For gambling support and information:</p>
+                    <a href="https://www.begambleaware.org" target="_blank" rel="noopener">BeGambleAware.org</a>
+                    <a href="https://www.gamcare.org.uk" target="_blank" rel="noopener">GamCare.org.uk</a>
+                </div>
+            </div>
+            <div class="age-modal-footer">
+                <button id="ageConfirm" class="btn btn-primary">I am 18 or older</button>
+                <button id="ageDecline" class="btn btn-secondary">I am under 18</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

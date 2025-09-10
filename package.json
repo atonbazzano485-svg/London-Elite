@@ -1,0 +1,12 @@
+{
+  "name": "london-casino-elite",
+  "version": "1.0.0",
+  "description": "London's Premier Casino Hotels Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["casino", "hotels", "london", "luxury", "gaming"],
+  "author": "London Casino Elite",
+  "license": "MIT"
+}
